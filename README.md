@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Triadia Games Federation
 
-# Run and deploy your AI Studio app
+This repository is split into two separate apps:
 
-This contains everything you need to run your app locally.
+- `frontend/` - Vite + React web app
+- `backend/` - Express API server
 
-View your app in AI Studio: https://ai.studio/apps/197a3090-8939-44bc-abb8-8d4ae66ff530
+## Setup
 
-## Run Locally
+1. Install frontend dependencies:
+   `cd frontend && npm install`
+2. Install backend dependencies:
+   `cd ../backend && npm install`
 
-**Prerequisites:**  Node.js
+## Run
 
+Open two terminals from the repository root:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Frontend (port 3000):
+   `npm run dev:frontend`
+2. Backend (port 5000):
+   `npm run dev:backend`
+
+Health check endpoint:
+
+`GET http://localhost:5000/api/health`
